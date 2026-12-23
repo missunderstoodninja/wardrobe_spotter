@@ -7,6 +7,19 @@ Photos are never written to storage. The list is lost on restart.
 
 ## Setup
 
+This repository does not build on its own. Clone the
+[esp-mosaico-vibe](https://github.com/esp-mosaico/esp-mosaico-vibe) workspace,
+initialize its submodules, then clone this repository inside it:
+
+```sh
+git clone https://github.com/esp-mosaico/esp-mosaico-vibe.git
+cd esp-mosaico-vibe
+git submodule update --init submodule/esp-mosaico-utils submodule/esp-mosaico-bsp
+git clone https://github.com/missunderstoodninja/wardrobe_spotter.git projects/wardrobe_spotter
+```
+
+Then, in `projects/wardrobe_spotter`:
+
 1. `cp local_config.example.h local_config.h` and add your OpenRouter key
    (git-ignored). The key is compiled into the firmware: give it a low limit.
 2. Save Wi-Fi in Vibe Mode on the board.
