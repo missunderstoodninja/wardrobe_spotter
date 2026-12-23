@@ -1,0 +1,139 @@
+{
+ "schema_version": 1,
+ "steps": [
+  {
+   "action": "wait_visible",
+   "name": "heading",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "screenshot",
+   "file": "1-home.png"
+  },
+  {
+   "action": "tap",
+   "name": "scan",
+   "callbacks": [
+    "scan"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "busy_card",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "screenshot",
+   "file": "2-busy.png"
+  },
+  {
+   "action": "wait_visible",
+   "name": "done",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "screenshot",
+   "file": "3-results.png"
+  },
+  {
+   "action": "tap",
+   "name": "list_results",
+   "callbacks": [
+    "list_results"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "clear",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "screenshot",
+   "file": "4-list.png"
+  },
+  {
+   "action": "tap",
+   "name": "back",
+   "callbacks": [
+    "back"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "scan",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "tap",
+   "name": "scan",
+   "callbacks": [
+    "scan"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "done",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "tap",
+   "name": "done",
+   "callbacks": [
+    "done"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "scan",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "tap",
+   "name": "list_home",
+   "callbacks": [
+    "list_home"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "clear",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "screenshot",
+   "file": "5-list-two-scans.png"
+  },
+  {
+   "action": "tap",
+   "name": "clear",
+   "callbacks": [
+    "clear"
+   ]
+  },
+  {
+   "action": "screenshot",
+   "file": "6-cleared.png"
+  },
+  {
+   "action": "tap",
+   "name": "back",
+   "callbacks": [
+    "back"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "scan",
+   "visible": true,
+   "max_frames": 300
+  }
+ ]
+}

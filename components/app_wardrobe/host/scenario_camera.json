@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "steps": [
+  {
+   "action": "wait_visible",
+   "name": "dismiss",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "screenshot",
+   "file": "camera.png"
+  },
+  {
+   "action": "tap",
+   "name": "dismiss",
+   "callbacks": [
+    "dismiss"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "scan",
+   "visible": true,
+   "max_frames": 300
+  }
+ ]
+}

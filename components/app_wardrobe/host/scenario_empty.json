@@ -1,0 +1,28 @@
+{
+ "schema_version": 1,
+ "steps": [
+  {
+   "action": "wait_visible",
+   "name": "scan",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "tap",
+   "name": "scan",
+   "callbacks": [
+    "scan"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "done",
+   "visible": true,
+   "max_frames": 300
+  },
+  {
+   "action": "screenshot",
+   "file": "empty.png"
+  }
+ ]
+}
